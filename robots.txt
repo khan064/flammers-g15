@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khan064.github.io/flammers-g15/sitemap.xml
