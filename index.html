@@ -89,6 +89,7 @@
     "https://www.instagram.com/flammers.pk/"
   ],
   "makesOffer": [
+    {"@type": "Offer", "name": "Free birthday party venue", "description": "No venue charge for birthday parties at Flammers, G-15 Markaz. Bring your own cake.", "price": "0", "priceCurrency": "PKR", "url": "https://khan064.github.io/flammers-g15/birthday-party/"},
     {"@type": "Offer", "name": "Solo Deal", "description": "1 zinger burger, 1 regular fries, 1 regular soft drink", "price": "700", "priceCurrency": "PKR"},
     {"@type": "Offer", "name": "Duo Deal", "description": "2 zinger burgers, 4 pcs chicken wings, 1 regular fries, 1 litre soft drink", "price": "1400", "priceCurrency": "PKR"},
     {"@type": "Offer", "name": "Family Fest 1", "description": "2 zinger burgers, 2 crunch burgers, 1 regular fries, 1.5 litre soft drink", "price": "2000", "priceCurrency": "PKR"},
@@ -120,6 +121,7 @@
     {"@type": "Question", "name": "Which areas does Flammers deliver to?", "acceptedAnswer": {"@type": "Answer", "text": "Flammers delivers burgers, pizza and wings to G-15, G-16, G-14, G-13, F-15, F-16, F-17, E-16 and H-15, Islamabad. Send your location on WhatsApp 0315 7666611 to confirm your street."}},
     {"@type": "Question", "name": "What deals does Flammers have?", "acceptedAnswer": {"@type": "Answer", "text": "Solo Rs 700, Duo Rs 1,400, Family Fest 1 Rs 2,000, Family Fest 2 Rs 2,500, Party Festival Rs 3,650, Ultimate Student Deal Rs 2,699, thin crust pizza from Rs 600 (small), Rs 1,400 (medium) and Rs 1,900 (large), midnight pizza deals from 10 PM to 1 AM from Rs 2,400, chicken deals from Rs 1,480, leg quarter Rs 499 and the Leg Quarter Deal Rs 899."}},
     {"@type": "Question", "name": "Does Flammers deliver to G-16?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Flammers delivers to G-16, along with G-15, G-14, G-13, F-15, F-16, F-17, E-16 and H-15, Islamabad. Send your location on WhatsApp 0315 7666611 to confirm your street."}},
+    {"@type": "Question", "name": "Can I have a birthday party at Flammers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The birthday venue at Flammers G-15 Markaz is free: the venue charge is Rs 0. Bring your own cake and friends, and order your food from us. Book on WhatsApp 0315 7666611."}},
     {"@type": "Question", "name": "Where is Flammers?", "acceptedAnswer": {"@type": "Answer", "text": "14 Saeed Center, G-15 Markaz, Islamabad."}},
     {"@type": "Question", "name": "What are Flammers opening hours?", "acceptedAnswer": {"@type": "Answer", "text": "Flammers is open every day from 12 PM to 3 AM (Pakistan time). Midnight pizza deals run from 10 PM to 1 AM."}}
   ]
@@ -176,6 +178,8 @@ section.alt{background:var(--bg2)}
 .pizza{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:28px}
 .pizza p{color:var(--mut);margin:0}.sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .sizes div{text-align:center;border:2px solid var(--org);border-radius:14px;padding:12px 6px}.sizes span{display:block;font-weight:700}.sizes b{font:30px/1.1 Anton,sans-serif;color:var(--yel);font-weight:400}
+.bday{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--bg2);border:2px solid var(--org);border-radius:24px;padding:28px}.bday h2 span{color:var(--yel)}.bday img{width:100%;max-width:320px;margin:0 auto;border-radius:16px}
+@media(max-width:700px){.bday{grid-template-columns:1fr;padding:20px}}
 @media(max-width:700px){.pizza{grid-template-columns:1fr}.sizes b{font-size:24px}}
 .deal{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
 section.alt .deal{background:var(--bg)}
@@ -248,7 +252,7 @@ footer a{color:var(--mut)}
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Flammers home"><svg aria-hidden="true"><use href="#flame"/></svg>FLAMMERS</a>
     <nav class="links" aria-label="Sections">
-      <a href="menu/">Menu</a><a href="deals/">Deals</a><a href="late-night-food/">Late night</a><a href="#delivery">Delivery</a><a href="#visit">Find us</a><a href="#about">About</a><a href="#faq">FAQ</a>
+      <a href="menu/">Menu</a><a href="deals/">Deals</a><a href="late-night-food/">Late night</a><a href="birthday-party/">Birthdays</a><a href="#delivery">Delivery</a><a href="#visit">Find us</a><a href="#about">About</a><a href="#faq">FAQ</a>
     </nav>
     <a class="btn b-org" href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%27d%20like%20to%20order" target="_blank" rel="noopener" style="min-height:42px;padding:8px 18px;font-size:15px">Order now</a>
   </div>
@@ -267,7 +271,7 @@ footer a{color:var(--mut)}
         <a class="btn b-out" href="https://www.foodpanda.pk/restaurant/k9zc/flammers-g-15-vd" target="_blank" rel="noopener">Order on Foodpanda</a>
         <a class="btn b-out" href="menu/">Menu and prices</a>
       </div>
-      <div class="facts"><span><b>Free delivery</b> in G-15, G-16 and F-16</span><span><b>4.8 ★</b> on Foodpanda, 100+ reviews</span><span><b>Pizza</b> from Rs 600</span><span><b>Open</b> 12 PM to 3 AM daily</span><span><b>Midnight deals</b> 10 PM to 1 AM</span></div>
+      <div class="facts"><span><b>Free delivery</b> in G-15, G-16 and F-16</span><span><b>4.8 ★</b> on Foodpanda, 100+ reviews</span><span><b>Pizza</b> from Rs 600</span><span><b>Open</b> 12 PM to 3 AM daily</span><span><b>Midnight deals</b> 10 PM to 1 AM</span><span><b>Birthday venue</b> Rs 0</span></div>
     </div>
     <div class="art">
       <svg viewBox="0 0 520 470" role="img" aria-label="A stacked burger with flames behind it">
@@ -304,6 +308,19 @@ footer a{color:var(--mut)}
 <h3 class="grp">Midnight pizza deals <small>10 PM to 1 AM</small></h3><div class="deals"><article class="deal hot"><h3>Big Bundle</h3><div class="pr"><small>Rs</small>4,900</div><p>2 large pizzas, 2 medium pizzas and a 1.5 litre soft drink.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Big%20Bundle" target="_blank" rel="noopener">Order this →</a></article><article class="deal"><h3>Party Pack</h3><div class="pr"><small>Rs</small>3,700</div><p>1 large pizza, 2 medium pizzas and a 1.5 litre soft drink.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Party%20Pack" target="_blank" rel="noopener">Order this →</a></article><article class="deal"><h3>Double Delight</h3><div class="pr"><small>Rs</small>3,100</div><p>2 large pizzas and a 1.5 litre soft drink.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Double%20Delight" target="_blank" rel="noopener">Order this →</a></article><article class="deal"><h3>Medium Magic</h3><div class="pr"><small>Rs</small>2,400</div><p>2 medium pizzas and a 1.5 litre soft drink.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Medium%20Magic" target="_blank" rel="noopener">Order this →</a></article></div>
 <h3 class="grp">Chicken deals</h3><div class="deals"><article class="deal"><h3>Chicken Deal (5 pcs)</h3><div class="pr"><small>Rs</small>1,480</div><p>Rs 1,480 without choice, Rs 1,650 with choice.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Chicken%20Deal%20(5%20pcs)" target="_blank" rel="noopener">Order this →</a></article><article class="deal"><h3>Fried Chicken Deal (10 pcs)</h3><div class="pr"><small>Rs</small>2,750</div><p>Rs 2,750 without choice, Rs 3,300 with choice.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Fried%20Chicken%20Deal%20(10%20pcs)" target="_blank" rel="noopener">Order this →</a></article><article class="deal hot"><h3>Leg Quarter Deal</h3><div class="pr"><small>Rs</small>899</div><p>2 pcs chicken, drink, fries, bun and your choice of dip: classic, BBQ, Flammy, buffalo, white special or garlic mayo.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Leg%20Quarter%20Deal" target="_blank" rel="noopener">Order this →</a></article><article class="deal"><h3>Leg Quarter</h3><div class="pr"><small>Rs</small>499</div><p>2 pcs fried chicken.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Leg%20Quarter" target="_blank" rel="noopener">Order this →</a></article><article class="deal"><h3>Breast Quarter</h3><div class="pr"><small>Rs</small>900</div><p>3 pcs fried chicken.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Breast%20Quarter" target="_blank" rel="noopener">Order this →</a></article></div>
 <h3 class="grp">More offers <small>From our Instagram</small></h3><div class="deals"><article class="deal"><h3>Lunch break deal</h3><div class="pr">20% <small>off</small></div><p>Off every day from 12 to 5 PM. For offices, students, everyone.</p><a href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%20would%20like%20the%20Lunch%20break%20deal" target="_blank" rel="noopener">Order this →</a></article></div></div>
+  </div>
+</section>
+
+<section id="birthday" aria-labelledby="bh" style="padding-top:0">
+  <div class="wrap">
+    <div class="bday">
+      <div>
+        <h2 id="bh">Birthday party venue <span>Rs 0</span></h2>
+        <p class="sub">Celebrate your birthday at Flammers, G-15 Markaz, with no venue charge. Apna cake lao, doston ko bulao!</p>
+        <div class="ctas"><a class="btn b-wa" href="https://wa.me/923157666611?text=Hi%20Flammers%2C%20I%27d%20like%20to%20book%20the%20free%20birthday%20venue.%20Date%20and%20time%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Book on WhatsApp</a><a class="btn b-out" href="birthday-party/">Birthday details</a></div>
+      </div>
+      <a href="birthday-party/"><img src="img/birthday-party-venue-g15.webp" width="720" height="1280" loading="lazy" alt="Birthday party at Flammers, G-15 Markaz: venue Rs 0. Apna cake lao, doston ko bulao."></a>
+    </div>
   </div>
 </section>
 
@@ -394,6 +411,7 @@ footer a{color:var(--mut)}
     <details><summary>What are your opening hours?</summary><p>Every day from 12 PM to 3 AM (Pakistan time). Midnight pizza deals run from 10 PM to 1 AM.</p></details>
     <details><summary>Do you deliver to G-16?</summary><p>Yes. G-16 is one of our 9 delivery sectors, with G-15, G-14, G-13, F-15, F-16, F-17, E-16 and H-15. Send your location on WhatsApp 0315 7666611 and we'll confirm your street.</p></details>
     <details><summary>Where exactly are you?</summary><p>14 Saeed Center, G-15 Markaz, Islamabad. Tap "Get directions" above to open Google Maps.</p></details>
+    <details><summary>Can I have a birthday party at Flammers?</summary><p>Yes. The birthday venue at Flammers G-15 Markaz is free: the venue charge is Rs 0. Bring your own cake and friends, and order your food from us. Book on WhatsApp 0315 7666611. <a href="birthday-party/">See birthday details</a>.</p></details>
     <details><summary>Can I order for a party or office?</summary><p>Yes. The Party Festival deal (Rs 3,650) and Family Fest deals are made for groups. For bigger orders, WhatsApp us a day ahead.</p></details>
   </div>
 </section>
@@ -402,7 +420,7 @@ footer a{color:var(--mut)}
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Flammers · Burger, pizza and wings delivery in G-13, G-14, G-15, G-16, F-15, F-16, F-17, E-16 and H-15, Islamabad</span>
-    <span><a href="menu/">Menu and prices</a> · <a href="deals/">Deals</a> · <a href="late-night-food/">Late night food</a> · <a href="tel:+923157666611">0315 7666611</a> · <a href="https://www.instagram.com/flammers.pk/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.foodpanda.pk/restaurant/k9zc/flammers-g-15-vd" target="_blank" rel="noopener">Foodpanda</a></span>
+    <span><a href="menu/">Menu and prices</a> · <a href="deals/">Deals</a> · <a href="late-night-food/">Late night food</a> · <a href="birthday-party/">Birthday venue</a> · <a href="tel:+923157666611">0315 7666611</a> · <a href="https://www.instagram.com/flammers.pk/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.foodpanda.pk/restaurant/k9zc/flammers-g-15-vd" target="_blank" rel="noopener">Foodpanda</a></span>
   </div>
 </footer>
 
