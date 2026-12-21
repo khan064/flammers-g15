@@ -8,6 +8,24 @@
     <image:image><image:loc>https://khan064.github.io/flammers-g15/og.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://khan064.github.io/flammers-g15/menu/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://khan064.github.io/flammers-g15/deals/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://khan064.github.io/flammers-g15/late-night-food/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://khan064.github.io/flammers-g15/delivery/g-16/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
